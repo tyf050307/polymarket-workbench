@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="232" viewBox="0 0 880 232" role="img" aria-labelledby="title">
+  <title id="title">Windows 三步启动：安装 Docker Desktop、完整解压 ZIP、双击 Start-Windows.bat</title>
+  <rect width="880" height="232" rx="18" fill="#101822"/>
+  <g font-family="Segoe UI, Microsoft YaHei, sans-serif" fill="#eef6fd">
+    <text x="28" y="44" font-size="24" font-weight="700">Windows · 双击启动</text>
+    <g fill="#1b2a38" stroke="#365468">
+      <rect x="28" y="76" width="250" height="115" rx="12"/>
+      <rect x="315" y="76" width="250" height="115" rx="12"/>
+      <rect x="602" y="76" width="250" height="115" rx="12"/>
+    </g>
+    <g font-size="14" fill="#82e5d7" font-weight="700">
+      <text x="48" y="107">步骤 1</text><text x="335" y="107">步骤 2</text><text x="622" y="107">步骤 3</text>
+    </g>
+    <g font-size="19" font-weight="700">
+      <text x="48" y="143">安装 Docker Desktop</text><text x="335" y="143">完整解压 ZIP</text><text x="622" y="143">双击 Start-Windows.bat</text>
+    </g>
+    <g font-size="14" fill="#c3d2e1">
+      <text x="48" y="168">打开一次，使用 Linux 容器</text><text x="335" y="168">进入解压后的项目目录</text><text x="622" y="168">等待默认浏览器打开</text>
+    </g>
+  </g>
+</svg>

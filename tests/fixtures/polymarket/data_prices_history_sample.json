@@ -1,0 +1,4260 @@
+{
+  "data": [
+    {
+      "timestamp": 1797613680,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797613740,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797613800,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797613860,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797613920,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797613980,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797614040,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797614100,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797614160,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797614220,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797614280,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797614340,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797614400,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797614460,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797614520,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797614580,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797614640,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797614700,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797614760,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797614820,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797614880,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797614940,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797615000,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797615060,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797615120,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797615180,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797615240,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797615300,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797615360,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797615420,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797615480,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797615540,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797615600,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797615660,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797615720,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797615780,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797615840,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797615900,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797615960,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797616020,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797616080,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797616140,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797616200,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797616260,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797616320,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797616380,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797616440,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797616500,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797616560,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797616620,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797616680,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797616740,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797616800,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797616860,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797616920,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797616980,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797617040,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797617100,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797617160,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797617220,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797617280,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797617340,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797617400,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797617460,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797617520,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797617580,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797617640,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797617700,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797617760,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797617820,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797617880,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797617940,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797618000,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797618060,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797618120,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797618180,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797618240,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797618360,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797618420,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797618480,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797618540,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797618600,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797618660,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797618720,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797618780,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797618840,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797618900,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797618960,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797619020,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797619080,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797619140,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797619200,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797619260,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797619320,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797619380,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797619440,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797619500,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797619560,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797619620,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797619680,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797619740,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797619800,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797619860,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797619920,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797619980,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797620040,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797620100,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797620160,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797620220,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797620280,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797620340,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797620400,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797620460,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797620520,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797620580,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797620640,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797620700,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797620760,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797620820,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797620880,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797620940,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797621000,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797621060,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797621120,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797621180,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797621240,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797621300,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797621360,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797621420,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797621480,
+      "price": 0.0035,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797621600,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797621660,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797621720,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797621780,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797621840,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797621900,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797621960,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797622020,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797622080,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797622140,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797622200,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797622260,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797622320,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797622380,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797622440,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797622500,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797622560,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797622620,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797622680,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797622740,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797622800,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797622860,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797622920,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797622980,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797623040,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797623100,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797623160,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797623220,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797623280,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797623340,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797623400,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797623460,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797623520,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797623580,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797623640,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797623700,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797623760,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797623820,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797623880,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797623940,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797624000,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797624060,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797624120,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797624180,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797624240,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797624300,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797624360,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797624420,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797624480,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797624540,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797624600,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797624660,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797624720,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797624780,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797624840,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797624900,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797624960,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797625020,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797625080,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797625140,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797625200,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797625260,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797625320,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797625380,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797625440,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797625500,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797625560,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797625620,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797625680,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797625740,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797625800,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797625860,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797625920,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797625980,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797626040,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797626100,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797626160,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797626220,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797626280,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797626340,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797626400,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797626460,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797626520,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797626580,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797626640,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797626700,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797626760,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797626820,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797626880,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797626940,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797627000,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797627060,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797627120,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797627180,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797627240,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797627300,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797627360,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797627420,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797627480,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797627540,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797627600,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797627660,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797627720,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797627780,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797627840,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797627900,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797627960,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797628020,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797628080,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797628140,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797628200,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797628260,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797628320,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797628380,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797628440,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797628500,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797628560,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797628620,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797628680,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797628740,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797628800,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797628860,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797628920,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797628980,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797629040,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797629100,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797629160,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797629220,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797629280,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797629340,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797629400,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797629460,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797629520,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797629580,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797629640,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797629700,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797629760,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797629820,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797629880,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797629940,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797630000,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797630060,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797630120,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797630180,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797630240,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797630300,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797630360,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797630420,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797630480,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797630540,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797630600,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797630660,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797630720,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797630780,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797630840,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797630900,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797630960,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797631020,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797631080,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797631140,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797631200,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797631260,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797631320,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797631380,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797631440,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797631500,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797631560,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797631620,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797631680,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797631740,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797631800,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797631860,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797631920,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797631980,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797632040,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797632100,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797632160,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797632220,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797632280,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797632340,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797632400,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797632460,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797632520,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797632580,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797632640,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797632700,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797632760,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797632820,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797632880,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797632940,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797633000,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797633060,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797633120,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797633180,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797633240,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797633300,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797633360,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797633420,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797633480,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797633540,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797633600,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797633660,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797633720,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797633780,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797633840,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797633900,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797633960,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797634020,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797634080,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797634140,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797634200,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797634260,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797634320,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797634380,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797634440,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797634500,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797634560,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797634620,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797634680,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797634740,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797634800,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797634860,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797634920,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797634980,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797635040,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797635100,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797635160,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797635220,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797635280,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797635340,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797635400,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797635460,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797635520,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797635580,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797635640,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797635700,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797635760,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797635820,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797635880,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797635940,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797636000,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797636060,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797636120,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797636180,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797636240,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797636300,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797636360,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797636420,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797636480,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797636540,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797636600,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797636660,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797636720,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797636780,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797636840,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797636900,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797636960,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797637020,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797637080,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797637140,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797637200,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797637260,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797637320,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797637380,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797637440,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797637500,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797637560,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797637620,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797637680,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797637740,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797637800,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797637860,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797637920,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797637980,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797638040,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797638100,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797638160,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797638220,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797638280,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797638340,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797638400,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797638460,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797638520,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797638580,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797638640,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797638700,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797638760,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797638820,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797638880,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797638940,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797639000,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797639060,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797639120,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797639180,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797639240,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797639300,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797639360,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797639420,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797639480,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797639540,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797639600,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797639660,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797639720,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797639780,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797639840,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797639900,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797639960,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797640020,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797640080,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797640140,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797640200,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797640260,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797640320,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797640380,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797640440,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797640500,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797640560,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797640620,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797640680,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797640740,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797640800,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797640860,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797640920,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797640980,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797641040,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797641100,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797641160,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797641220,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797641280,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797641340,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797641400,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797641460,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797641520,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797641580,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797641640,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797641700,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797641760,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797641820,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797641880,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797641940,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797642000,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797642060,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797642120,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797642180,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797642240,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797642300,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797642360,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797642420,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797642480,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797642540,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797642600,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797642660,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797642720,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797642780,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797642840,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797642900,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797642960,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797643020,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797643080,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797643140,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797643200,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797643260,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797643320,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797643380,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797643440,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797643500,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797643560,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797643620,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797643680,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797643740,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797643800,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797643860,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797643920,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797643980,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797644040,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797644100,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797644160,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797644220,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797644280,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797644340,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797644400,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797644460,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797644520,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797644580,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797644640,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797644700,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797644760,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797644820,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797644880,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797644940,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797645000,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797645060,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797645120,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797645180,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797645240,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797645300,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797645360,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797645420,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797645480,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797645540,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797645600,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797645660,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797645720,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797645780,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797645840,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797645900,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797645960,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797646020,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797646080,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797646140,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797646200,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797646260,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797646320,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797646380,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797646440,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797646500,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797646560,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797646620,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797646680,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797646740,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797646800,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797646860,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797646920,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797646980,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797647040,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797647100,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797647160,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797647220,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797647280,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797647340,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797647400,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797647460,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797647520,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797647580,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797647640,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797647700,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797647760,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797647820,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797647880,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797647940,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797648000,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797648060,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797648120,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797648180,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797648240,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797648300,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797648360,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797648420,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797648480,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797648540,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797648600,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797648660,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797648720,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797648780,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797648840,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797648900,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797648960,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797649020,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797649080,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797649140,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797649200,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797649260,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797649320,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797649380,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797649440,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797649500,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797649560,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797649620,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797649680,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797649740,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797649800,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797649860,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797649920,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797649980,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797650040,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797650100,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797650160,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797650220,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797650280,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797650340,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797650400,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797650460,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797650520,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797650580,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797650640,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797650700,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797650760,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797650820,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797650880,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797650940,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797651000,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797651060,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797651120,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797651180,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797651240,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797651300,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797651360,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797651420,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797651480,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797651540,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797651600,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797651660,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797651720,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797651780,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797651840,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797651900,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797651960,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797652020,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797652080,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797652140,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797652200,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797652260,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797652320,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797652380,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797652440,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797652500,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797652560,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797652620,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797652680,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797652740,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797652800,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797652860,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797652920,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797652980,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797653040,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797653100,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797653160,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797653220,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797653280,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797653340,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797653400,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797653460,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797653520,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797653580,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797653640,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797653700,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797653760,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797653820,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797653880,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797653940,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797654000,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797654060,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797654120,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797654180,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797654240,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797654300,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797654360,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797654420,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797654480,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797654540,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797654600,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797654660,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797654720,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797654780,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797654840,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797654900,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797654960,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797655020,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797655080,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797655140,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797655200,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797655260,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797655320,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797655380,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797655440,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797655500,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797655560,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797655620,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797655680,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797655740,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797655800,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797655860,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797655920,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797655980,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797656040,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797656100,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797656160,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797656220,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797656280,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797656340,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797656400,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797656460,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797656520,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797656580,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797656640,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797656700,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797656760,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797656820,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797656880,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797656940,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797657000,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797657060,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797657120,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797657180,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797657240,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797657300,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797657360,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797657420,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797657480,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797657540,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797657600,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797657660,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797657720,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797657780,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797657840,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797657900,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797657960,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797658020,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797658080,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797658140,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797658200,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797658260,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797658320,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797658380,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797658440,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797658500,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797658560,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797658620,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797658680,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797658740,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797658800,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797658860,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797658920,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797658980,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797659040,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797659100,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797659160,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797659220,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797659280,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797659340,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797659400,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797659460,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797659520,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797659580,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797659640,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797659700,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797659760,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797659820,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797659880,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797659940,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797660000,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797660060,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797660120,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797660180,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797660240,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797660300,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797660360,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797660420,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797660480,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797660540,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797660600,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797660660,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797660720,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797660780,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797660840,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797660900,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797660960,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797661020,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797661080,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797661140,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797661200,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797661260,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797661320,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797661380,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797661440,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797661500,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797661560,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797661620,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797661680,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797661740,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797661800,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797661860,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797661920,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797661980,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797662040,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797662100,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797662160,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797662220,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797662280,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797662340,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797662400,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797662460,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797662520,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797662580,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797662640,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797662700,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797662760,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797662820,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797662880,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797662940,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797663000,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797663060,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797663120,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797663180,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797663240,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797663300,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797663360,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797663420,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797663480,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797663540,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797663600,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797663660,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797663720,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797663780,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797663840,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797663900,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797663960,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797664020,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797664080,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797664140,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797664200,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797664260,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797664320,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797664380,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797664440,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797664500,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797664560,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797664620,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797664680,
+      "price": 0.0025,
+      "resolution_seconds": 60
+    },
+    {
+      "timestamp": 1797664690,
+      "price": 0.0025,
+      "resolution_seconds": 0
+    }
+  ],
+  "pagination": {
+    "limit": 10000,
+    "offset": 0,
+    "has_more": false,
+    "next_cursor": null
+  }
+}
