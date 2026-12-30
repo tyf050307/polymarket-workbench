@@ -1,6 +1,7 @@
 """数据存档服务（DAT-01/02）：市场、盘口与行情快照落库。"""
 from __future__ import annotations
 
+import logging
 import json
 from typing import Any
 
@@ -13,6 +14,7 @@ from app.money import money_str, q8
 from app.services.config_service import ConfigService
 from app.services.market import MarketService, parse_gamma_market
 
+logger = logging.getLogger(__name__)
 
 class ArchiveService:
     def __init__(self, session: Session, settings: Settings, markets: MarketService,
@@ -32,10 +34,11 @@ class ArchiveService:
             stats = self._archive()
             job.status = "SUCCESS"
             job.stats_json = json.dumps(stats, ensure_ascii=False)
-        except Exception as exc:  # noqa: BLE001
+        except Exception:  # noqa: BLE001
+            logger.exception("archive job failed: %s", job_name)
             job.status = "FAILED"
-            job.error = f"{type(exc).__name__}: {exc}"
-            stats = {"error": job.error}
+            job.error = "ARCHIVE_FAILED"
+            stats = {"error": "ARCHIVE_FAILED"}
         job.finished_at = now_iso(self.clock)
         self.session.flush()
         return stats

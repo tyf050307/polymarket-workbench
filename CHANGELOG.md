@@ -9,3 +9,4 @@
 - 修复手动市场翻译接口的 `UnboundLocalError`，并添加回归测试。
 - 新增 Windows 双击启动入口：首次生成本地口令、启动 Docker Compose，并在服务就绪后打开浏览器；README 新增图解。
 - 在 README 和配置模板中补充按用途配置指南，区分本地操作口令、DeepSeek API Key 和只读持仓地址。
+- 加固错误响应：异常详情仅写服务端日志，不再返回给前端（修复 CodeQL 异常信息暴露提示）。

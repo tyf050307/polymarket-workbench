@@ -1,6 +1,7 @@
 """对账服务（05 §4）。交易所状态为准；不一致 → MISMATCH 并冻结新 LIVE 订单。"""
 from __future__ import annotations
 
+import logging
 import re
 from dataclasses import dataclass, field
 from decimal import Decimal
@@ -27,6 +28,7 @@ TERMINAL = ("FILLED", "CANCELED", "REJECTED", "EXPIRED")
 
 _REJECT_HTTP_STATUS_RE = re.compile(r"status_code=(\d{3})")
 
+logger = logging.getLogger(__name__)
 
 def exchange_rejected_error(last_error: str | None) -> bool:
     """订单提交时是否被交易所明确 HTTP 4xx 拒绝（订单未进入撮合/挂单）。
@@ -289,10 +291,11 @@ class ReconciliationService:
             self.session.flush()
             try:
                 self.positions.apply_fill(trade)
-            except Exception as exc:  # noqa: BLE001
+            except Exception:  # noqa: BLE001
+                logger.exception("fill apply failed: %s", f.trade_id)
                 self.session.delete(trade)
                 self.session.flush()
-                mismatches.append({"type": "FILL_APPLY_FAILED", "trade_id": f.trade_id, "error": str(exc)})
+                mismatches.append({"type": "FILL_APPLY_FAILED", "trade_id": f.trade_id, "error": "FILL_APPLY_FAILED"})
                 continue
             seen_trade_ids.add(f.trade_id)
             imported_trades += 1
@@ -393,8 +396,9 @@ class ReconciliationService:
                 continue
             try:
                 info = adapter.get_order(key)
-            except Exception as exc:  # noqa: BLE001
-                out.append({"order_id": o.id, "result": "query_failed", "error": str(exc)[:200]})
+            except Exception:  # noqa: BLE001
+                logger.warning("order query failed: %s", o.id, exc_info=True)
+                out.append({"order_id": o.id, "result": "query_failed", "error": "QUERY_FAILED"})
                 continue
             if not isinstance(info, dict):
                 out.append({"order_id": o.id, "result": "no_data"})

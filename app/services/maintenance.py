@@ -6,6 +6,7 @@
 """
 from __future__ import annotations
 
+import logging
 import re
 import sqlite3
 from datetime import datetime, timedelta, timezone
@@ -22,6 +23,7 @@ from app.services.config_service import ConfigService
 # 仅匹配本服务自己生成的备份文件名，避免轮转时误删手工备份
 BACKUP_NAME_RE = re.compile(r"^polymarket-\d{8}T\d{6}Z\.db$")
 
+logger = logging.getLogger(__name__)
 
 def backup_filename(when: datetime) -> str:
     """UTC 时间戳命名，字典序即时间序，便于按文件名轮转。"""
@@ -113,7 +115,6 @@ def retention_due(session: Session, now: datetime, hour: int, minute: int) -> bo
         return True
     when = parse_iso(last)
     return when is None or when < last_due_slot(now, hour, minute)
-
 
 class RetentionService:
     def __init__(self, session: Session, config: ConfigService, clock: Clock | None = None) -> None:
@@ -223,5 +224,6 @@ class BackupService:
                         stale.unlink(missing_ok=True)
                     except OSError:
                         pass
-            return {"ok": False, "error": f"{type(exc).__name__}: {exc}",
+            logger.exception("backup failed")
+            return {"ok": False, "error": "BACKUP_FAILED",
                     "at": iso(self.clock.now())}

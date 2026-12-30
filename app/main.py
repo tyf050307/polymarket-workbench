@@ -1764,10 +1764,11 @@ def create_app(settings: Settings | None = None, *, clock: Clock | None = None,
                     "closed_trade_count": res["metrics"].get("closed_trade_count"),
                     "open_position_count": res["metrics"].get("open_position_count"),
                 })
-            except Exception as exc:  # noqa: BLE001
+            except Exception:  # noqa: BLE001
+                logger.exception("reference wallet refresh failed: %s", addr)
                 session.rollback()
                 errors.append({"name": ref["name"], "address": addr,
-                               "error": f"{type(exc).__name__}: {exc}"})
+                               "error": "刷新失败（详情见服务端日志）"})
         AuditService(session, ctx.clock).log(
             "SMART_MONEY_REFERENCE_REFRESHED", actor="ui", entity_type="watchlist",
             details={"refreshed": len(refreshed), "errors": len(errors),
@@ -1874,8 +1875,9 @@ def create_app(settings: Settings | None = None, *, clock: Clock | None = None,
         for addr in targets[:20]:
             try:
                 results.append(svc.refresh_wallet(addr))
-            except Exception as exc:  # noqa: BLE001
-                errors.append({"address": addr, "error": f"{type(exc).__name__}: {exc}"})
+            except Exception:  # noqa: BLE001
+                logger.exception("wallet refresh failed: %s", addr)
+                errors.append({"address": addr, "error": "刷新失败（详情见服务端日志）"})
         return ok({"discovered": discovered, "refreshed": results, "errors": errors})
 
     @app.post("/api/smart-money/{address}/follow-backtest")
@@ -1956,7 +1958,7 @@ def create_app(settings: Settings | None = None, *, clock: Clock | None = None,
         try:
             return ok(svc.generate(strategy_id))
         except KeyError as exc:
-            raise NotFound(str(exc)) from exc
+            raise NotFound("策略不存在") from exc
 
     @app.get("/api/strategies/signals")
     def list_strategy_signals(strategy_id: str | None = None, limit: int = 100,

@@ -106,7 +106,7 @@ def test_snapshot_falls_back_to_stale_cache_on_outage(session, clock):
     assert stale.get("stale") is True
     assert stale["cash_balance"] == "10.00000000"
     assert stale["positions_count"] == 2
-    assert any("network down" in e for e in stale["errors"])
+    assert stale["errors"] and all("network down" not in e for e in stale["errors"])
 
 
 def test_snapshot_no_funder(session, clock):

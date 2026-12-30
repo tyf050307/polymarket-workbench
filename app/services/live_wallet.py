@@ -7,6 +7,7 @@
 """
 from __future__ import annotations
 
+import logging
 import time
 from decimal import Decimal, InvalidOperation
 from typing import Any, Callable
@@ -18,6 +19,7 @@ from app.config import Settings
 from app.models import Market
 from app.money import D, ZERO, money_str, q8, to_dec_str
 
+logger = logging.getLogger(__name__)
 
 def _dec(v: Any) -> Decimal | None:
     if v is None:
@@ -26,7 +28,6 @@ def _dec(v: Any) -> Decimal | None:
         return D(to_dec_str(v) if isinstance(v, float) else str(v))
     except (InvalidOperation, ValueError, TypeError):
         return None
-
 
 class LiveWalletService:
     def __init__(self, session: Session, settings: Settings, public: Any,
@@ -133,14 +134,16 @@ class LiveWalletService:
                         "status": p.get("status"),
                     })
                 positions_out.sort(key=lambda x: Decimal(x["current_value"]), reverse=True)
-            except Exception as exc:  # noqa: BLE001
-                errors.append(f"持仓查询失败: {type(exc).__name__}: {exc}")
+            except Exception:  # noqa: BLE001
+                logger.exception("live wallet positions query failed")
+                errors.append("持仓查询失败（详情见服务端日志）")
             try:
                 val = self.public.get_value(funder)
                 if isinstance(val, dict) and val.get("value") is not None:
                     data_api_value = _dec(val.get("value"))
-            except Exception as exc:  # noqa: BLE001
-                errors.append(f"市值查询失败: {type(exc).__name__}: {exc}")
+            except Exception:  # noqa: BLE001
+                logger.exception("live wallet value query failed")
+                errors.append("市值查询失败（详情见服务端日志）")
         else:
             errors.append("公共数据客户端未配置")
 
@@ -151,8 +154,9 @@ class LiveWalletService:
                 ba = adapter.get_balance_allowance_collateral()
                 raw = int(str(ba.get("balance", "0")))
                 cash = (Decimal(raw) / Decimal("1000000")).quantize(Decimal("0.000001"))
-            except Exception as exc:  # noqa: BLE001
-                errors.append(f"pUSD 余额查询失败: {type(exc).__name__}: {exc}")
+            except Exception:  # noqa: BLE001
+                logger.exception("live wallet pUSD balance query failed")
+                errors.append("pUSD 余额查询失败（详情见服务端日志）")
         else:
             errors.append("CLOB 适配器未配置（无法读取 pUSD 现金）")
 

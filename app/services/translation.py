@@ -6,6 +6,7 @@
 """
 from __future__ import annotations
 
+import logging
 import json
 import re
 from typing import Any
@@ -75,6 +76,7 @@ Return ONLY one valid JSON object.
 - Do not output Markdown or explanatory text.
 - Do not change the original meaning."""
 
+logger = logging.getLogger(__name__)
 
 def _looks_chinese(text: str) -> bool:
     if not text:
@@ -95,7 +97,6 @@ def _symbol_corrupted(source: str, translated: str) -> bool:
     if src_has_euro and "€" not in (translated or ""):
         return True
     return False
-
 
 class TranslationService:
     def __init__(self, session: Session, settings: Settings, clock: Clock | None = None,
@@ -199,7 +200,7 @@ class TranslationService:
                     translate_batch(batch[mid:])
                 else:
                     stats["failed"] += 1
-                    stats["error"] = str(exc)
+                    stats["error"] = "翻译失败（详情见服务端日志）"
                 return
             log_usage(ts, "SUCCESS", usage=usage)
             missing: list[Market] = []
@@ -228,7 +229,11 @@ class TranslationService:
             for start in range(0, len(todo), chunk_size):
                 translate_batch(todo[start:start + chunk_size])
         except LLMError as exc:
-            stats["error"] = str(exc)
+            if str(exc) == "NO_LLM_KEY":
+                stats["error"] = "NO_LLM_KEY"
+            else:
+                logger.warning("translation failed: %s", exc)
+                stats["error"] = "翻译失败（详情见服务端日志）"
             stats["failed"] += len(todo) - stats["translated"]
         finally:
             if own_client and client is not None and hasattr(client, "close"):

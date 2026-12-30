@@ -1,6 +1,7 @@
 """订单服务：预览、提交、撤单、状态机、模拟盘成交（05 §3 / 06 §4/§6.4）。"""
 from __future__ import annotations
 
+import logging
 import json
 import uuid
 from dataclasses import dataclass
@@ -47,6 +48,7 @@ TRANSITIONS: dict[str, tuple[str, ...]] = {
     "EXPIRED": (),
 }
 
+logger = logging.getLogger(__name__)
 
 @dataclass
 class BookForPreview:
@@ -644,8 +646,9 @@ class OrderService:
                 position_id=position_id,
             )
         except Exception as exc:  # noqa: BLE001
+            logger.exception("order signing failed: %s", order.id)
             self.transition(order, "REJECTED", f"SIGN_FAILED:{type(exc).__name__}", ts=ts)
-            order.last_error = f"{type(exc).__name__}: {exc}"
+            order.last_error = "SIGN_FAILED"
             self.runtime.consecutive_failures += 1
             self.audit.log("ORDER_REJECTED_LOCAL", entity_type="order", entity_id=order.id,
                            details={"error": order.last_error})
@@ -658,22 +661,25 @@ class OrderService:
                     version=getattr(signed, "version", None),
                 )
                 self.session.flush()
-        except Exception as exc:  # noqa: BLE001
+        except Exception:  # noqa: BLE001
+            logger.warning("local order hash failed: %s", order.id, exc_info=True)
             self.audit.log("LOCAL_ORDER_HASH_FAILED", entity_type="order", entity_id=order.id,
-                           details={"error": f"{type(exc).__name__}: {exc}"})
+                           details={"error": "LOCAL_ORDER_HASH_FAILED"})
         # 阶段2：提交交易所——超时/连接中断等结果未知 -> UNKNOWN，禁止重发（05 §3）
         try:
             resp = adapter.post_signed_order(signed, order_type=order.order_type)
-        except TimeoutError as exc:
+        except TimeoutError:
+            logger.warning("order submit timed out: %s", order.id)
             self.transition(order, "UNKNOWN", "SUBMIT_TIMEOUT", ts=ts)
-            order.last_error = f"{type(exc).__name__}: {exc}"
+            order.last_error = "SUBMIT_TIMEOUT"
             self.runtime.consecutive_failures += 1
             self.audit.log("ORDER_UNKNOWN", entity_type="order", entity_id=order.id,
                            details={"reason": "timeout", "error": order.last_error})
             return
         except Exception as exc:  # noqa: BLE001
+            logger.exception("order submit failed: %s", order.id)
             self.transition(order, "UNKNOWN", f"SUBMIT_ERROR:{type(exc).__name__}", ts=ts)
-            order.last_error = f"{type(exc).__name__}: {exc}"
+            order.last_error = "SUBMIT_ERROR"
             self.runtime.consecutive_failures += 1
             self.audit.log("ORDER_UNKNOWN", entity_type="order", entity_id=order.id,
                            details={"error": order.last_error})
@@ -724,14 +730,15 @@ class OrderService:
             try:
                 info = adapter.get_order(order.exchange_order_id)
             except Exception:  # noqa: BLE001
-                order.last_error = str(exc)
+                logger.warning("order cancel failed: %s", order.id, exc_info=True)
+                order.last_error = "CANCEL_FAILED"
                 self.transition(order, "UNKNOWN", "CANCEL_FAILED_UNKNOWN", ts=ts)
                 return order
             status = str(info.get("status", "")).lower() if isinstance(info, dict) else ""
             if status in ("matched", "filled"):
                 self.transition(order, "FILLED", "filled_before_cancel", payload=info, ts=ts)
             else:
-                order.last_error = str(exc)
+                order.last_error = "CANCEL_FAILED"
         return order
 
     def cancel_all(self, book_id: str | None = None, actor: str = "ui") -> list[Order]:
